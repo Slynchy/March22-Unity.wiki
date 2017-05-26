@@ -3,6 +3,10 @@
 * Transitions:
     + Third parameter boolean, for whether go straight to next line or wait
     + Add reverse animations, for reversing the grayscale
+* SetFlag, ClearFlag, MakeDecision code
+* m22IF functionality
+    + Same as in the C++ version; "m22IF flag function_to_call_if_true"
+    + Maybe change to a regular lowercase "if"?
 * Add parameters to ClearCharacters function
     + So user can clear specific characters
 * Inline functionality to dialogue

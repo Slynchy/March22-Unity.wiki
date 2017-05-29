@@ -3,7 +3,7 @@
 | NewPage                                                 | Starts a new page (Interactive Narrative mode only)                                                                 |
 | DrawBackground ( _backgroundName )                      | Transitions to the specified background.                                                                            |
 | PlayMusic ( _fileName )                                 | Plays the specified music                                                                                           |
-| StopMusic                                               | Stops any music playing                                                                                             |
+| StopMusic ( _speed )                                    | Stops any music playing, fading out according to speed (default: 1.0)                                               |
 | PlaySting ( _fileName)                                  | Plays a one-shot SFX                                                                                                |
 | SetActiveTransition ( _transitionName )                 | (DEPRECATED) Sets the active transition mode to the specified one                                                   |
 | HideWindow                                              | Hides any UI visible to the user                                                                                    |

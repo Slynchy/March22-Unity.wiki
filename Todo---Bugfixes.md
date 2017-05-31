@@ -11,6 +11,7 @@
 * Add parameters to ClearCharacters function
     + So user can clear specific characters
 * Inline functionality to dialogue
+    + Will use {{ }} to represent inline functionality.
     + Wait N seconds before finishing typewriter effect
     + ~~Centered text? For novel mode? Would have to be manually done, since Unity text doesn't support by default.~~
     + ^^ Added \n parsing, so can be faked? Needs to see if it operates well on all devices

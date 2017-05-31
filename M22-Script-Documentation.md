@@ -19,3 +19,4 @@
 | MakeDecision ( _choice1Text, _choice1Flag, _choice2Text, _choice2Flag, _choice3Text="", _choice3Flag="" | Poses a decision to the player. Example: MakeDecision "Choice 1" choice_1 "Choice 2" choice_2 "Choice 3" choice_3            |
 | m22IF ( _flagToCheck, _commandToRun, _commandParameters )| Checks if the flag exists/is true, and runs the command if it is. Example: m22IF choice_1 Goto somewhereInChapter  |
 | SetFlag ( _flagToSet )                                   | Sets the flag specified to true.                                                                                   |
+| PlayVideo ( _videoToPlay )                                   | Plays the specified video and halts the game until finished.                                                                                   |

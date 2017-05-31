@@ -1,5 +1,6 @@
 # Todo List (ordered by priority)
 * ~~LoadScript functionality~~
+    + Need to unload loaded assets prior to loading the new script.
 * ~~Transitions:~~
     + ~~Third parameter boolean, for whether go straight to next line or wait~~
     + ~~Add reverse animations, for reversing the grayscale~~

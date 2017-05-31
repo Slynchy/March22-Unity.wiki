@@ -17,4 +17,4 @@
 * Add more parameters to PlayMusic function
     + Speed of fade-in (like the StopMusic function)
     + What channel (for multiple music tracks)
-* Video playback
+* ~~Video playback~~

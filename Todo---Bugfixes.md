@@ -1,8 +1,8 @@
 # Todo List (ordered by priority)
-* LoadScript functionality
-* Transitions:
-    + Third parameter boolean, for whether go straight to next line or wait
-    + Add reverse animations, for reversing the grayscale
+* ~~LoadScript functionality~~
+* ~~Transitions:~~
+    + ~~Third parameter boolean, for whether go straight to next line or wait~~
+    + ~~Add reverse animations, for reversing the grayscale~~
 * ~~SetFlag, ClearFlag, MakeDecision code~~
 * ~~m22IF functionality~~
     + ~~Same as in the C++ version; "m22IF flag function_to_call_if_true"~~

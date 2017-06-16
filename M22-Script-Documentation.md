@@ -6,8 +6,8 @@
 | StopMusic ( _speed )                                    | Stops any music playing, fading out according to speed (default: 1.0)                                               |
 | PlaySting ( _fileName)                                  | Plays a one-shot SFX                                                                                                |
 | SetActiveTransition ( _transitionName )                 | (DEPRECATED) Sets the active transition mode to the specified one                                                   |
-| HideWindow                                              | Hides any UI visible to the user                                                                                    |
-| ShowWindow                                              | Shows any UI that is hidden from HideWindow                                                                         |
+| HideWindow ( _speedPercent )                                              | Hides any UI visible to the user                                                                                    |
+| ShowWindow ( _speedPercent )                                             | Shows any UI that is hidden from HideWindow                                                                         |
 | DrawCharacter ( _name, _modifier, _xPos )               | Draws the specified character with the specified modifier (if found) at the specified X position                    |
 | Transition ( _newBackground, _transitionName, _speed? ) | Transitions from the current background to the new one, using the specified transition from "Resources/Transitions" |
 | ClearCharacters                                         | Clears the currently drawn characters off the screen.                                                               |

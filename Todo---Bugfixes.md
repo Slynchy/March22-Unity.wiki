@@ -6,12 +6,12 @@
     + After, calling "DrawBackground school_scienceroom 200" would interpolate the position to 200 pixels to the right.
 * Character movement
     + Similar to the background movement; if the character is already drawn and the only difference in parameters is position, then interpolate position to new one.
-* Custom function "ScrollingBackground" needs to be actually written!
-* Need to update all "Debug.LogError" calls to "Debug.LogErrorFormat" and include the M22 script line that caused the error.
 * Inline functionality to dialogue
     + Will use {{ }} to represent inline functionality.
     + Wait N seconds before finishing typewriter effect
         - i.e. **"This is dialogue... {{Wait 500}}or is it?"**
+* Need to update all "Debug.LogError" calls to "Debug.LogErrorFormat" and include the M22 script line that caused the error.
+* Custom function "ScrollingBackground" needs to be actually written!
 * Add more parameters to PlayMusic function
     + Speed of fade-in (like the StopMusic function)
     + What channel (for multiple music tracks)

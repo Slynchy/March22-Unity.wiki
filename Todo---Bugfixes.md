@@ -1,21 +1,18 @@
-# Todo List (ordered by priority)
-* ~~LoadScript functionality~~
-    + Need to unload loaded assets prior to loading the new script.
-* ~~Transitions:~~
-    + ~~Third parameter boolean, for whether go straight to next line or wait~~
-    + ~~Add reverse animations, for reversing the grayscale~~
-* ~~SetFlag, ClearFlag, MakeDecision code~~
-* ~~m22IF functionality~~
-    + ~~Same as in the C++ version; "m22IF flag function_to_call_if_true"~~
-    + ~~Maybe change to a regular lowercase "if"?~~
-* Add parameters to ClearCharacters function
-    + So user can clear specific characters
+# Todo/Bug List (ordered by priority)
+
+* Character transitioning uses same shader as background transitions, which causes conflict. Would also cause conflict between two characters, so this needs fixing. 
+* Background positioning
+    + i.e. "DrawBackground school_scienceroom -200" will draw it -200 pixels to the left
+    + After, calling "DrawBackground school_scienceroom 200" would interpolate the position to 200 pixels to the right.
+* Character movement
+    + Similar to the background movement; if the character is already drawn and the only difference in parameters is position, then interpolate position to new one.
+* Custom function "ScrollingBackground" needs to be actually written!
+* Need to update all "Debug.LogError" calls to "Debug.LogErrorFormat" and include the M22 script line that caused the error.
 * Inline functionality to dialogue
     + Will use {{ }} to represent inline functionality.
     + Wait N seconds before finishing typewriter effect
-    + ~~Centered text? For novel mode? Would have to be manually done, since Unity text doesn't support by default.~~
-    + ^^ Added \n parsing, so can be faked? Needs to see if it operates well on all devices
+        - i.e. **"This is dialogue... {{Wait 500}}or is it?"**
 * Add more parameters to PlayMusic function
     + Speed of fade-in (like the StopMusic function)
     + What channel (for multiple music tracks)
-* ~~Video playback~~
+* Need to unload loaded assets prior to loading the new script.

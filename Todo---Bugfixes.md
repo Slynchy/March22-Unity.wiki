@@ -1,6 +1,5 @@
 # Todo/Bug List (ordered by priority)
 
-* ~Character transitioning uses same shader as background transitions, which causes conflict. Would also cause conflict between two characters, so this needs fixing.~ Code now instances the material on creation.
 * ~Background positioning~
     + Doesn't currently play nice with transitions (i.e. moved-background --> transition works, but transition --> moved-background is not possible)
 * ~Character movement~

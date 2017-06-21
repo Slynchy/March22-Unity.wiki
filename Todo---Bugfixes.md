@@ -5,7 +5,6 @@
 * ~Character movement~
 * ~Inline functionality to dialogue~
 * Need to update all "Debug.LogError" calls to "Debug.LogErrorFormat" and include the M22 script line that caused the error.
-* Custom function "ScrollingBackground" needs to be actually written!
 * Add more parameters to PlayMusic function
     + Speed of fade-in (like the StopMusic function)
     + What channel (for multiple music tracks)

@@ -1,5 +1,11 @@
+# 22/06/2017
+* Fixed bug with changing background during a background movement.
+* Added new function(s) to M22 scripting language:
+    + SetAnimationType ( _type ) - Changes animation type. Currently takes "lerp" or "smooth".
+* Fixed inconsistencies with namespaces; all March22 code should be under M22 namespace now.
+
 # 21/06/2017
-* Added two new functions to M22 scripting language:
+* Added new function(s) to M22 scripting language:
     + SetMovementSpeed ( _speed ) - Sets speed of new movement animations (on characters and backgrounds, namely)
     + SetTextSpeed ( _speed ) - Sets the text speed of the typewriter effect.
     + Both of these take multiplier floats as parameters, so 1.0 is normal while 2.0 is twice as fast, etc.

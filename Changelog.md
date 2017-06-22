@@ -1,3 +1,9 @@
+# 22/06/2017 - 2
+* Added decision selection screen fade-in
+* Fixed character name mapping integers to floats improperly
+* Fixed inline functions leaking into dialogue/narrative if you skip the text before the function executes
+* Added error check on character loading
+
 # 22/06/2017
 * Fixed bug with changing background during a background movement.
 * Added new function(s) to M22 scripting language:

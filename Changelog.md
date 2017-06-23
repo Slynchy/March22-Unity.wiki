@@ -1,3 +1,9 @@
+# 23/06/2017
+* Added new function(s) to M22 scripting language:
+    + ClearCharacters ( _instant ) - Clears all characters from screen. If true, do immediately.
+* Fixed ClearCharacter requiring two parameters; now only needs one, but can take two
+* Added lots more of test script
+
 # 22/06/2017 - 2
 * Added decision selection screen fade-in
 * Fixed character name mapping integers to floats improperly

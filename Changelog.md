@@ -1,3 +1,14 @@
+# 24/06/2017
+* Added compile-time variable system
+    + Add new variables to "Resources/VARIABLES.txt" in the same format as the examples
+    + Use them in the script by prepending and appending [[ and ]] respectively on the variable.
+    + Example:
+        - "testvariable === I am a variable!"
+        - "This is a line of dialogue. Also, [[testvariable]]"
+        - Result: "This is a line of dialogue. Also, I am a variable!"
+    + This takes place before compiling the script, so variables can have single-line functionality.
+    + Might do multi-line functions for macros via '\n'
+
 # 23/06/2017
 * Added new function(s) to M22 scripting language:
     + ClearCharacters ( _instant ) - Clears all characters from screen. If true, do immediately.

@@ -1,3 +1,9 @@
+# 07/07/2017
+* Added new function(s) to M22 scripting language:
+    + PlayLoopedSting ( _name, _volume, _speed = 1.0 ) - Plays the specified SFX on loop, at the requested volume and fades it in (if specified).
+    + StopLoopedSting ( _name, _speed = 1.0 ) - Fades out/stops the specified SFX if it is playing.
+* Fixed bug with transition shader where transitioning from nothing to something would have a white effect.
+
 # 24/06/2017
 * Added compile-time variable system
     + Add new variables to "Resources/VARIABLES.txt" in the same format as the examples

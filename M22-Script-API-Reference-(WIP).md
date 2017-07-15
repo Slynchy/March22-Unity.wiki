@@ -75,10 +75,63 @@ Fades in and plays on loop the specified track from "Resources/Music"
     PlayMusic sad_music
     character "Aw I'm depressed now."
 
-## StopMusic
-Fades out and stops all music playing.
+## StopMusic ( __speed_ )
+Fades out and stops active music playing.
+
+| Parameter       | Description                                                                          |
+|-----------------|--------------------------------------------------------------------------------------|
+|  _speed         | Speed multiplier for fading out, where 1.0 is default. Float.                        |
 ### Usage
     PlayMusic sad_music
     character "Aw I'm depressed now."
-    StopMusic
+    StopMusic 0.66
     character "Uh oh, the music has stopped?"
+
+## PlaySting ( __filename_ )
+Plays a one-shot SFX from the Resources folder.
+
+| Parameter       | Description                                                                          |
+|-----------------|--------------------------------------------------------------------------------------|
+| _filename       | Filename of desired SFX under "Resources/SFX". String.                               |
+### Usage
+    PlaySting ominous_eery_noise
+    character "Oh dear, how ominous and eery!"
+
+## HideWindow
+Hides the textbox with a very quick fade-out.
+### Usage
+    We have some dialogue here.
+        HideWindow
+        DrawBackground new_bg
+        ShowWindow
+    What we just did is hid the window while the background was changing!
+
+## ShowWindow
+Shows the textbox with a very quick fade-in.
+### Usage
+    We have some dialogue here.
+        HideWindow
+        DrawBackground new_bg
+        ShowWindow
+    What we just did is hid the window while the background was changing!
+
+## DrawCharacter ( __characterName_, __emotion_, __Xoffset_, __newLine_ )
+Draws the specified character on screen, with the following parameters as modifiers:
+
+| Parameter       | Description                                                                          |
+|-----------------|--------------------------------------------------------------------------------------|
+| _characterName  | Name of character from "Resources/Characters". String.                               |
+| _emotion        | Emotion of character to draw from "Resources/Characters/CharName". String.           |
+| _Xoffset        | How much to offset the character horizontally. Integer.                              |
+| _newLine        | Go to the next line immediately or wait until the character has faded in? Boolean.   |
+### Usage
+    This is some dialogue
+    DrawCharacter newchar an_emotion
+    newchar is now on screen!
+    DrawCharacter newchar a_new_emotion
+    newchar now has a different face!
+    DrawCharacter newchar a_new_emotion 200
+    newchar is now 200 pixels to the right!
+    DrawCharacter newchar a_new_emotion -200 true
+    newchar is moving while I'm talking!
+

@@ -1,22 +1,5 @@
     public enum LINETYPE
     {
-        NEW_PAGE,
-        NARRATIVE,
-        DRAW_BACKGROUND,
-        PLAY_MUSIC,
-        STOP_MUSIC,
-        PLAY_STING,
-        CHECKPOINT,
-        COMMENT,
-        SET_ACTIVE_TRANSITION,
-        HIDE_WINDOW,
-        SHOW_WINDOW,
-        DIALOGUE,
-        DRAW_CHARACTER,
-        TRANSITION,
-        CLEAR_CHARACTERS,
-        CLEAR_CHARACTER,
-        EXECUTE_FUNCTION,
         GOTO,
         WAIT,
         ENABLE_NOVEL_MODE,
@@ -183,4 +166,21 @@ Executes the specified custom function.
     DrawBackground snowy_day
     ExecuteFunction snow_effect
     Oh, it's snowing!
+
+## Goto ( __checkpointName_ )
+Jumps straight to the specified checkpoint.
+
+| Parameter       | Description                                                                          |
+|-----------------|--------------------------------------------------------------------------------------|
+| _checkpointName | Name of checkpoint to jump to. Refer to checkpoint guidance.                         |
+### Usage
+    --chkpnt1
+        This is checkpoint 1.
+        But we don't want to be here, we want to go to chkpnt 3.
+        Goto chkpnt3
+    --chkpnt2
+        This is checkpoint 2.
+        This won't get seen because we're skipping it!
+    --chkpnt3
+        This is checkpoint 3.
 

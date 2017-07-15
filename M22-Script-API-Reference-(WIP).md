@@ -116,7 +116,7 @@ Shows the textbox with a very quick fade-in.
     What we just did is hid the window while the background was changing!
 
 ## DrawCharacter ( __characterName_, __emotion_, __Xoffset_, __newLine_ )
-Draws the specified character on screen, with the following parameters as modifiers:
+Draws the specified character on screen. Intended for use in VN mode. Used with the following parameters as modifiers:
 
 | Parameter       | Description                                                                          |
 |-----------------|--------------------------------------------------------------------------------------|
@@ -134,4 +134,53 @@ Draws the specified character on screen, with the following parameters as modifi
     newchar is now 200 pixels to the right!
     DrawCharacter newchar a_new_emotion -200 true
     newchar is moving while I'm talking!
+
+## Transition ( __background_, __transition_, __unknown_ )
+Transitions to the specified background using the specified grayscale transition file.
+
+| Parameter       | Description                                                                          |
+|-----------------|--------------------------------------------------------------------------------------|
+| _background     | Name of background from "Resources/Backgrounds". String.                             |
+| _transition     | Name of grayscale transition image from "Resources/Transitions". String.             |
+| _unknown        | I have no idea what this does and I cannot remember. Integer.                        |
+### Usage
+    We're going to show the passage of time by fading to black.
+        Transition black tr-delayblinds 0
+    // And then back to normal!
+        Transition new_bg tr-delayblinds 0
+    And done!
+
+## ClearCharacters
+Clears the screen of all characters currently visible.
+### Usage
+    DrawCharacter char_1 emote_1 300 true
+    DrawCharacter char_2 emote_1 -300 true
+    DrawCharacter char_3 emote_1 600
+    Oh dear, too many characters!
+    ClearCharacters
+    All gone!
+
+## ClearCharacter ( __charName_, __newLine_ )
+Clears the specified character off the screen.
+
+| Parameter       | Description                                                                          |
+|-----------------|--------------------------------------------------------------------------------------|
+| _charName       | Name of character, from "Resources/Characters". String.                              |
+| _newLine        | Jump to the next line immediately or wait until the character is faded out? Boolean. |
+### Usage
+    DrawCharacter char_1 emote_1 300 true
+    me "Oh hello, Mr char_1!"
+    ClearCharacter char_1 true
+    me "Oh, goodbye I guess?"
+
+## ExecuteFunction ( __funcName_ )
+Executes the specified custom function.
+
+| Parameter       | Description                                                                          |
+|-----------------|--------------------------------------------------------------------------------------|
+| _funcName       | The name of the custom function to call. Refer to custom function documentation.     |
+### Usage
+    DrawBackground snowy_day
+    ExecuteFunction snow_effect
+    Oh, it's snowing!
 

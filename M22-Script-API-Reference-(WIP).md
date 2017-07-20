@@ -118,19 +118,20 @@ Draws the specified character on screen. Intended for use in VN mode. Used with 
     DrawCharacter newchar a_new_emotion -200 true
     newchar is moving while I'm talking!
 
-## Transition ( __background_, __transition_, __unknown_ )
+## Transition ( __background_, __transition_, __inOrOut_, __speed_ )
 Transitions to the specified background using the specified grayscale transition file.
 
 | Parameter       | Description                                                                          |
 |-----------------|--------------------------------------------------------------------------------------|
 | _background     | Name of background from "Resources/Backgrounds". String.                             |
 | _transition     | Name of grayscale transition image from "Resources/Transitions". String.             |
-| _unknown        | I have no idea what this does and I cannot remember. Integer.                        |
+| _inOrOut        | Is the transition fading in or out? "in" for in, "out" for out.                      |
+| _speed          | Speed of the animation. Float. Optional.                                             |
 ### Usage
     We're going to show the passage of time by fading to black.
-        Transition black tr-delayblinds 0
+        Transition black tr-delayblinds in
     // And then back to normal!
-        Transition new_bg tr-delayblinds 0
+        Transition new_bg tr-delayblinds out 2.0
     And done!
 
 ## ClearCharacters

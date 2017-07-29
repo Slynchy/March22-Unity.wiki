@@ -1,12 +1,5 @@
     public enum LINETYPE
     {
-        GOTO,
-        WAIT,
-        ENABLE_NOVEL_MODE,
-        DISABLE_NOVEL_MODE,
-        MAKE_DECISION,
-        IF_STATEMENT,
-        SET_FLAG,
         LOAD_SCRIPT,
         PLAY_VIDEO,
         MOVEMENT_SPEED,
@@ -14,7 +7,6 @@
         ANIMATION_TYPE,
         PLAY_SFX_LOOPED,
         STOP_SFX_LOOPED,
-        NUM_OF_LINETYPES
     }
 
 ## NewPage
@@ -184,4 +176,72 @@ Jumps straight to the specified checkpoint.
         This won't get seen because we're skipping it!
     --chkpnt3
         This is checkpoint 3.
+
+## Wait ( __waitTime_ )
+Jumps straight to the specified checkpoint.
+
+| Parameter       | Description                                                                          |
+|-----------------|--------------------------------------------------------------------------------------|
+| _waitTime       | Amount of time to wait in milliseconds. Integer.                                     |
+### Usage
+    This is some dialogue.{{Wait 500}} And here's some more!
+    Or alternatively...
+    Wait 230
+    You can wait between lines too!
+
+## EnableNovelMode/DisableNovelMode
+Enables/disables "novel mode", where the text box covers the screen and new lines are presented below the last.
+
+### Usage
+    EnableNovelMode
+    Now my character can do a big monologue.
+    There's no character naming here, as it's intended for narrative only.
+    DisableNovelMode
+    char "Back to normal!"
+
+## MakeDecision ( __choice1TXT_, __choice1Flag_, __choice2TXT_, __choice2Flag_, __choice3TXT_, __choice3Flag_ )
+Presents the decision prefab to the player, with the specified choices.
+
+| Parameter       | Description                                                                          |
+|-----------------|--------------------------------------------------------------------------------------|
+| _choice1TXT     | The text to show the player for choice 1. String, surround with quote marks ("").    |
+| _choice1Flag    | Flag to set if the player picks this choice. String.                                 |
+| _choice2TXT     | The text to show the player for choice 2. String, surround with quote marks ("").    |
+| _choice2Flag    | Flag to set if the player picks this choice. String.                                 |
+| _choice3TXT     | The text to show the player for choice 3. String, surround with quote marks (""). Optional.    |
+| _choice3Flag    | Flag to set if the player picks this choice. String. Optional.                       |
+### Usage
+    Let's give the player a choice.
+    MakeDecision "Why?" choiceA1_1 "Yeah, of course." choiceA1_2
+        // Now one of these flags will be true, so we can check which with an IF statement.
+    m22IF choiceA1_1 Goto chapter2
+    m22IF choiceA1_2 Goto chapter2b
+
+## m22IF ( __flagName_, _functionIfTrue )
+Checks the specified flag. If true, it runs the function. Otherwise, continues to the next line.
+
+| Parameter       | Description                                                                          |
+|-----------------|--------------------------------------------------------------------------------------|
+| _flagName       | Name of the flag to check. String.                                                   |
+| _functionIfTrue | Function to run if the flag is true. String.                                         |
+### Usage
+    // For debug purposes, let's set a flag secretly.
+    SetFlag testFlag
+    // Now let's test the flag.
+    m22IF asdfasdf Goto chapter2
+        // This will return false, so it'll fall to the next line.
+    m22IF testFlag This can also be dialogue! Or speech! Whatever you need!
+
+## SetFlag ( __flagName_ )
+Sets the specified flag to true.
+
+| Parameter       | Description                                                                          |
+|-----------------|--------------------------------------------------------------------------------------|
+| _flagName       | The name of the flag to set to true. String.                                         |
+### Usage
+    The "SetFlag" function is intended for debug purposes, but it has uses besides debugging.
+    SetFlag rubbishDeveloper
+    Now we can check that flag easily.
+    m22IF rubbishDeveloper Oi, that's not very nice.
+
 

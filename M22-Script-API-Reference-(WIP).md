@@ -1,14 +1,3 @@
-    public enum LINETYPE
-    {
-        LOAD_SCRIPT,
-        PLAY_VIDEO,
-        MOVEMENT_SPEED,
-        TEXT_SPEED,
-        ANIMATION_TYPE,
-        PLAY_SFX_LOOPED,
-        STOP_SFX_LOOPED,
-    }
-
 ## NewPage
 Clears the current page of text and goes to the next line. Narrative/novel mode only.
 ### Usage
@@ -244,4 +233,98 @@ Sets the specified flag to true.
     Now we can check that flag easily.
     m22IF rubbishDeveloper Oi, that's not very nice.
 
+## LoadScript ( __fileName_ )
+Unloads loaded assets and compiles/loads the specified script.
 
+| Parameter       | Description                                                                          |
+|-----------------|--------------------------------------------------------------------------------------|
+| _fileName       | The path to the script file, starting from "Resources/". String.                     |
+### Usage
+    me "This script file is getting awwwwfully long!"
+    me "You might even crash someone's device with this much dialogue."
+    me "Not the mention all the loaded assets!"
+    you "Oh no, what can I do?!"
+    LoadScript new_script_file
+    This dialogue will never be seen because it is after the LoadScript function!
+
+## PlayVideo ( __fileName_ )
+Plays the specified video file under "Resources/Videos". Must be in Unity-friendly format.
+
+| Parameter       | Description                                                                          |
+|-----------------|--------------------------------------------------------------------------------------|
+| _fileName       | The path to the video file, starting from "Resources/Videos". String.                |
+### Usage
+    me "Hey, you said you hired an animator, right?"
+    you "Yeah, he even made an AVI file!"
+    me "That won't do, it has to be an MP4!"
+    you "He did that too!"
+    me "Ah, in that case!"
+    PlayVideo crappy_animation
+    me "That was awful."
+
+## SetMovementSpeed ( __speed_ )
+Sets the speed of animations, such as character movement or fade-in.
+
+| Parameter       | Description                                                                          |
+|-----------------|--------------------------------------------------------------------------------------|
+| _speed          | Speed multiplier for the animations, default "1.0". Float.                           |
+### Usage
+    DrawCharacter char_1 emote_1 0 false
+    me "You came in pretty slowly."
+    SetMovementSpeed 2.0
+    DrawCharacter char_1 emote_1 300 false
+    SetMovementSpeed 3.0
+    DrawCharacter char_1 emote_1 -300 false
+    you "How about now? Muahahaha~!"
+
+## SetTextSpeed ( __speed_ )
+Sets the speed of the typewriter effect, on the text.
+
+| Parameter       | Description                                                                          |
+|-----------------|--------------------------------------------------------------------------------------|
+| _speed          | Speed multiplier for the text, default "1.0". Float.                                 |
+### Usage
+    I'm very happy!
+    SetTextSpeed 0.6
+    Actually...
+    SetTextSpeed 0.2
+    I'm sad.
+
+## SetAnimationType ( __type_ )
+Sets the type of animation to use for movement or fade-in, for backgrounds or characters.
+
+| Parameter       | Description                                                                          |
+|-----------------|--------------------------------------------------------------------------------------|
+| _type           | Type of animation to use, either "Lerp" or "Smooth". String.                         |
+### Usage
+    // This one is pretty hard to show an example of
+    // If you need a scrolling background, Lerp is better
+    // For characters, Smooth is better
+    // Make sure to reset it to what you need it to be after use!
+
+## PlayLoopedSting ( __file_, __volume_, __fadeSpeed_ )
+Plays the specified SFX file on loop, at the specified volume, and fades in.
+
+| Parameter       | Description                                                                          |
+|-----------------|--------------------------------------------------------------------------------------|
+| _file           | File to load under "Resources/SFX". String.                                          |
+| _volume         | Volume to play at, default 1.0. Float. Optional.                                     |
+| _fadeSpeed      | Speed to fadein the SFX at. Float. Optional.                                         |
+### Usage
+    PlayLoopedSting crowded_room 0.3 1.0
+    me "Wow this room sure is crowded!"
+    StopLoopedSting crowded_room 0.4
+    me "Hm, maybe not."
+
+## StopLoopedSting ( __file_, __fadeSpeed_ )
+Stops the specified SFX from playing, fading it out at the specified speed. 
+
+| Parameter       | Description                                                                          |
+|-----------------|--------------------------------------------------------------------------------------|
+| _file           | Sting to stop playing. String.                                                       |
+| _fadeSpeed      | Speed to fade-out the SFX at. Float. Optional.                                         |
+### Usage
+    PlayLoopedSting crowded_room 0.3 1.0
+    me "Wow this room sure is crowded!"
+    StopLoopedSting crowded_room 0.4
+    me "Hm, maybe not."

@@ -1,3 +1,37 @@
+# 21/07/2017
+* Removed parameter limit on custom functions.
+    + Need to retroactively fix WrittenNote underscore usage.
+
+# 20/07/2017
+* Added speed parameter to Transition function.
+* Added new function(s) to M22 scripting language:
+    + DrawSprite ( _filename ) - Animates in the specified sprite, in the same manner as the WrittenNote function.
+
+# 19/07/2017
+* Fixed bugs pertaining to multiple character draw calls.
+* Fixed bug where whitespace was treated as a NewPage function call.
+* Added two custom functions:
+    + SakuraEffect - Same as snow effect but with animated cherry-blossom leaves.
+    + WrittenNote - Animates in a written note with text. Text must not contain spaces, instead using underscores.
+
+# 18/07/2017
+* Added an input wrapper, for multi-platform compiling.
+* Optimized Android compilation settings.
+* Fixed bugs pertaining to multiple operations on a single character (i.e. change sprite while moving)
+* LoadScript now unloads loaded assets.
+    + This could be further optimised when changing the LoadScript function to be asynchronous, by comparing assets queued for loading with assets already loaded, so we only unload what is unused and load what is needed.
+
+# 17/07/2017
+* Fixed bug with moving multiple characters at once.
+
+# 15/07/2017
+* Changed the WaitState system to a queue-based system.
+    + i.e. if "Wait 500" was somehow called 5 times in one frame, it would wait for 2500 milliseconds total.
+
+# 09/07/2017
+* Made the script compiler independent of Unity.
+    + Requires UnityWrapper.cs to be configured if used outside of Unity.
+
 # 07/07/2017
 * Added new function(s) to M22 scripting language:
     + PlayLoopedSting ( _name, _volume, _speed = 1.0 ) - Plays the specified SFX on loop, at the requested volume and fades it in (if specified).
